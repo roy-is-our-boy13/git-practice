@@ -1,17 +1,31 @@
 # git-practice
 
-**Working Files:** Where you create and edit your code.
 
-Git add
+## Understanding Git Workflow
 
-**Staging Area:** Changes you've selected for your next commit.
+### 1. Working Files
+Where you create and edit your code.
 
-Git commit
+### 2. Staging Area
+Changes you've selected for your next commit.
 
-**Local Repository:** Your saved Git history and commits on your computer.
+```bash
+git add
+```
 
-Git push
+### 3. Local Repository
+Your saved Git history and commits on your computer.
 
-**GitHub:** Your project's shared online repository.
+```bash
+git commit
+```
+
+### 4. GitHub
+Your project's shared online repository.
+
+```bash
+git push
+```
+
 
 **Live Project:** https://musical-piroshki-44a605.netlify.app/
